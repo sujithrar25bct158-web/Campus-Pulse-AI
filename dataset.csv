@@ -1,0 +1,47 @@
+category,feedback,sentiment
+College,The teachers are very helpful,Positive
+College,The campus is beautiful,Positive
+College,The library is excellent,Positive
+College,Good teaching and facilities,Positive
+College,I love my college,Positive
+College,The classrooms are very clean,Positive
+College,Teachers explain concepts clearly,Positive
+College,The college environment is peaceful,Positive
+College,The classrooms are dirty,Negative
+College,Teachers are not helpful,Negative
+College,Very poor facilities,Negative
+College,I am unhappy with the college,Negative
+College,The library is not maintained,Negative
+College,Teaching quality is very poor,Negative
+College,The campus is unpleasant,Negative
+College,The college is disappointing,Negative
+College,The college is okay,Neutral
+College,Classes are average,Neutral
+College,Facilities are normal,Neutral
+College,The campus is fine,Neutral
+Hotel,The food is delicious,Positive
+Hotel,Excellent customer service,Positive
+Hotel,The room is very comfortable,Positive
+Hotel,I enjoyed the food,Positive
+Hotel,The hotel is wonderful,Positive
+Hotel,Food quality is very bad,Negative
+Hotel,The service is terrible,Negative
+Hotel,Rooms are dirty,Negative
+Hotel,I am disappointed with the hotel,Negative
+Hotel,Very poor customer service,Negative
+Hotel,The food is average,Neutral
+Hotel,Service was okay,Neutral
+Hotel,The room was normal,Neutral
+Product,Excellent product quality,Positive
+Product,I love this product,Positive
+Product,Very useful and easy to use,Positive
+Product,Good value for money,Positive
+Product,Product quality is amazing,Positive
+Product,The product is defective,Negative
+Product,Very poor quality,Negative
+Product,Not worth buying,Negative
+Product,I hate this product,Negative
+Product,The product stopped working,Negative
+Product,The product is average,Neutral
+Product,It works normally,Neutral
+Product,Nothing special about this product,Neutral
